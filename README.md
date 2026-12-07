@@ -255,7 +255,10 @@ are well above that: 100% of statements, lines and functions, and about 98% of b
 - **Product images are illustrations, not product photos.** The SVGs in `public/images` are drawn
   product illustrations, and `guarantee-seal.png` is a simple seal. Their filenames match the catalog
   paths, so real product photos can replace them under the same names.
+- **Spacing is close to Figma, but not guaranteed pixel-perfect.** I had access to the Figma file
+  but not to Dev Mode. Sizes, colours and fonts were taken from the properties panel on the right,
+  but without Dev Mode the exact spacing and margins between elements aren't available. Some
+  spacing may still be a few pixels off, and the substitute font (Figtree for Gilroy) makes text
+  run slightly wider.
 - **Learn More links** point to `#`, because the prototype has no product pages.
 - **Checkout** opens a confirmation dialog only. There is no payment flow.
-- **No end-to-end or visual regression tests.** Nothing automatically checks the layout against the
-  Figma or tests it in a real browser at each width.
