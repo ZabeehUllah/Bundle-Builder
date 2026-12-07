@@ -1,0 +1,7 @@
+export { IconGuaranteeSeal } from './guarantee-seal.svg'
+export { IconPlanReview } from './plan-review.svg'
+export { IconShipping } from './shipping.svg'
+export { IconStepCamera } from './step-icon-camera.svg'
+export { IconStepExtraProtection } from './step-icon-extra-protection.svg'
+export { IconStepPlan } from './step-icon-plan.svg'
+export { IconStepSensors } from './step-icon-sensors.svg'

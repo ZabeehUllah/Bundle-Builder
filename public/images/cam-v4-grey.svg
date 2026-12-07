@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+<defs>
+<radialGradient id="lens" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#3B4A7A"/><stop offset="0.55" stop-color="#121628"/><stop offset="1" stop-color="#05060A"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+
+<ellipse cx="80" cy="146" rx="40" ry="5" fill="#000" fill-opacity="0.08"/>
+<path d="M62 118h36l8 24H54z" fill="#7A7C83" stroke="#686A70"/>
+<rect x="72" y="104" width="16" height="18" rx="4" fill="#7A7C83" stroke="#686A70"/>
+<rect x="36" y="22" width="88" height="86" rx="22" fill="#9A9CA3" stroke="#686A70" stroke-width="1.5"/>
+<rect x="36" y="22" width="88" height="86" rx="22" fill="url(#sheen)"/>
+<rect x="46" y="32" width="68" height="62" rx="16" fill="#101114"/>
+
+<circle cx="80" cy="62" r="20" fill="#0E0F12"/>
+<circle cx="80" cy="62" r="15" fill="url(#lens)"/>
+<circle cx="74.75" cy="56.75" r="3.3" fill="#fff" fill-opacity="0.55"/>
+<circle cx="102" cy="42" r="2.5" fill="#2E7BF6"/>
+</svg>
