@@ -9,7 +9,7 @@ which is validated with Zod. Vitest and Testing Library run the tests.
 
 ## Getting started
 
-You need Node.js 22 (see `.nvmrc`; `>=20.19` works) and npm 10 or later.
+Requires Node.js 22 (see `.nvmrc`; `>=20.19` works) and npm 10 or later.
 
 ```bash
 npm install
@@ -125,7 +125,7 @@ stops the client and server from importing each other, and stops shared code fro
   - the hub minimum is enforced
 
   A corrupt or old-version save is ignored and the seeded system loads instead. Saving is
-  explicit, so changes you don't save are not kept.
+  explicit, so unsaved changes are not kept.
 - **Checkout** opens a confirmation dialog with the total.
 
 ## Responsive layout
@@ -206,7 +206,7 @@ Content is capped at 1261px wide: Figma's 1213px content width plus the page gut
 
 - **Express API instead of a static JSON import.** This is the optional bonus. The schema lives in
   `src/shared`, so the server checks the data and the client gets the same types. The cost is a second
-  process during development, which `npm run start:dev` starts for you.
+  process during development, which `npm run start:dev` starts alongside the client.
 - **MUI as the base.** Accordion, toggle buttons, dialog and snackbar come with keyboard and ARIA
   support. The cost is overriding MUI's defaults to match the design. Those overrides live in the
   theme and in each component's `*.styles.ts` file.
