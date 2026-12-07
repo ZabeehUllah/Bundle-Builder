@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.test.tsbuildinfo",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": [
+      "node",
+      "vite/client",
+      "vitest/globals",
+      "@testing-library/jest-dom"
+    ],
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "src/**/__tests__/**/*",
+    "src/setup-tests.ts",
+    "src/client/setup-tests.tsx",
+    "src/mocks",
+    "src/vite-env.d.ts"
+  ]
+}
